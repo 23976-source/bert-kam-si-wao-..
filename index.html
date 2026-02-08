@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GPA Calculator - เครื่องมือคำนวณเกรดเฉลี่ยออนไลน์ ใช้งานง่าย รวดเร็ว สำหรับนักเรียนนักศึกษา">
+  <title>GPA Calculator - คำนวณเกรดเฉลี่ยออนไลน์</title>
+  
+  <!-- Google Fonts - Kanit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Header จะถูก inject โดย header.js -->
+    
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="images/hero-bg.webp" alt="Hero Background" onerror="this.style.display='none'">
+        </div>
+        
+        <div class="hero-content">
+          <h1 class="hero-title">
+            คำนวณ <span class="text-primary">GPA</span> ของคุณ
+          </h1>
+          <p class="hero-subtitle">
+            เครื่องมือคำนวณเกรดเฉลี่ยที่ใช้งานง่าย รวดเร็ว และแม่นยำ<br>
+            สำหรับนักเรียนนักศึกษาทุกระดับชั้น
+          </p>
+          <div class="hero-buttons">
+            <a href="gpa-calculator.html" class="btn btn-primary btn-lg">
+              🎓 คำนวณ GPA เลย
+            </a>
+            <a href="subject-grade.html" class="btn btn-secondary btn-lg">
+              📝 คำนวณเกรดรายวิชา
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="section features">
+        <div class="container">
+          <h2 class="section-title">ทำไมต้องใช้ <span class="text-primary">GPA Calculator</span>?</h2>
+          
+          <div class="grid grid-3">
+            <div class="card feature-card">
+              <div class="feature-icon">⚡</div>
+              <h3 class="card-title">รวดเร็วทันใจ</h3>
+              <p class="card-text">คำนวณ GPA ได้ทันทีเพียงไม่กี่คลิก ไม่ต้องรอ ไม่ต้องลงทะเบียน</p>
+            </div>
+            
+            <div class="card feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3 class="card-title">แม่นยำ 100%</h3>
+              <p class="card-text">ใช้สูตรมาตรฐานในการคำนวณ ผลลัพธ์ถูกต้องทศนิยม 2 ตำแหน่ง</p>
+            </div>
+            
+            <div class="card feature-card">
+              <div class="feature-icon">📱</div>
+              <h3 class="card-title">ใช้ได้ทุกอุปกรณ์</h3>
+              <p class="card-text">รองรับทั้งคอมพิวเตอร์ แท็บเล็ต และมือถือ ใช้งานสะดวกทุกที่</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">วิธีการใช้งาน</h2>
+          
+          <div class="grid grid-4">
+            <div class="card text-center">
+              <div class="card-icon" style="margin: 0 auto var(--space-lg);">1</div>
+              <h4>เพิ่มรายวิชา</h4>
+              <p class="card-text">กรอกชื่อวิชาที่ต้องการคำนวณ</p>
+            </div>
+            
+            <div class="card text-center">
+              <div class="card-icon" style="margin: 0 auto var(--space-lg);">2</div>
+              <h4>เลือกเกรด</h4>
+              <p class="card-text">เลือกเกรดที่ได้ (A, B+, B, C+, ...)</p>
+            </div>
+            
+            <div class="card text-center">
+              <div class="card-icon" style="margin: 0 auto var(--space-lg);">3</div>
+              <h4>ระบุหน่วยกิต</h4>
+              <p class="card-text">ใส่จำนวนหน่วยกิตของวิชา</p>
+            </div>
+            
+            <div class="card text-center">
+              <div class="card-icon" style="margin: 0 auto var(--space-lg);">4</div>
+              <h4>ดูผลลัพธ์</h4>
+              <p class="card-text">ระบบคำนวณ GPA ให้อัตโนมัติ</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="section" style="background: var(--gradient-primary); text-align: center;">
+        <div class="container">
+          <h2 style="margin-bottom: var(--space-md);">พร้อมคำนวณ GPA แล้วหรือยัง?</h2>
+          <p class="text-gray" style="margin-bottom: var(--space-xl); font-size: var(--font-size-lg);">
+            เริ่มต้นใช้งานได้เลย ฟรี! ไม่ต้องสมัครสมาชิก
+          </p>
+          <a href="gpa-calculator.html" class="btn btn-secondary btn-lg">
+            เริ่มคำนวณเลย →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer จะถูก inject โดย footer.js -->
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>
